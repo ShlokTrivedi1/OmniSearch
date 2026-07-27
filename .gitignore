@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+chroma_db/
+.env
+.venv
+env/
+venv/
+ENV/
+.idea/
+.vscode/
+.DS_Store
